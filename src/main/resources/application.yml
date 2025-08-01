@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: dependency-checker
+  main:
+    web-application-type: none
+    banner-mode: off
+  ai:
+    mcp:
+      server:
+        name: maven-dependency-checker
+        version: 0.0.1
+
+logging:
+  pattern:
+    console: '{"timestamp":"%d{yyyy-MM-dd HH:mm:ss}","level":"%5p","thread":"%t","logger":"%c{1}","message":"%m"}%n'
+
+app:
+  config:
+    repositories:
+      - alias: central
+        url: https://repo.maven.apache.org/maven2
+        type: default

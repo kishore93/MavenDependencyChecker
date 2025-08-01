@@ -1,0 +1,17 @@
+{
+	"servers": {
+		"maven-dependency-checker": {
+			"type": "stdio",
+			"command": "java",
+			"args": [
+				"-Dspring.ai.mcp.server.stdio=true",
+				"-Dspring.profiles.active=prod",
+				"-Dspring.config.location=file:/path/to/external/config.yml",
+				"-jar",
+				"/path/to/dependency-checker-0.0.1-SNAPSHOT.jar"
+			]
+		}
+	},
+	"inputs": []
+}
+
